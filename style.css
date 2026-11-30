@@ -1,0 +1,1831 @@
+* {
+
+  box-sizing: border-box;
+
+}
+
+
+:root {
+
+  --black: #2b1912;
+
+  --black-soft: #3b261b;
+
+  --gold: #c9a46a;
+
+  --gold-light: #ead6b4;
+
+  --cream: #f3e9dc;
+
+  --text: #38251b;
+
+  --muted: #79685b;
+
+}
+
+
+html {
+
+  scroll-behavior: smooth;
+
+  scroll-padding-top: 86px;
+
+}
+
+
+body {
+
+  margin: 0;
+
+  color: var(--text);
+
+  background: #fbf7f1;
+
+  font-family: "DM Sans", sans-serif;
+
+}
+
+
+a {
+
+  color: inherit;
+
+  text-decoration: none;
+
+}
+
+
+/* CABEÇALHO */
+
+
+.topbar {
+
+  height: 82px;
+
+  padding: 0 7%;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  background: #2B1912;
+
+  color: #F5E8D2;
+
+  position: sticky;
+
+  top: 0;
+
+  z-index: 20;
+
+  border-bottom: 1px solid #8C693E;
+
+}
+
+
+.brand {
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  line-height: 1;
+
+  color: var(--gold-light);
+
+}
+
+
+.brand-mark {
+
+  font: 44px/0.9 "Playfair Display", serif;
+
+  letter-spacing: -4px;
+
+}
+
+
+.brand-mark span {
+
+  font-size: .55em;
+
+  margin: 0 3px;
+
+}
+
+
+.brand-sub {
+
+  font-size: 10px;
+
+  letter-spacing: 8px;
+
+  margin: 8px 0 0 7px;
+
+}
+
+
+.nav {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 32px;
+
+  font-size: 13px;
+
+  color: #e8e3dc;
+
+}
+
+
+.nav a:hover,
+
+.text-link:hover {
+
+  color: var(--gold);
+
+}
+
+
+.nav .nav-cta {
+
+  border: 1px solid var(--gold);
+
+  padding: 12px 18px;
+
+  color: var(--gold-light);
+
+}
+
+
+.menu-toggle {
+
+  display: none;
+
+  background: none;
+
+  border: 0;
+
+  color: white;
+
+  font-size: 27px;
+
+  cursor: pointer;
+
+}
+
+
+/* INÍCIO */
+
+
+.hero {
+
+  min-height: 620px;
+
+  position: relative;
+
+  display: flex;
+
+  align-items: center;
+
+  padding: 80px 10%;
+
+  color: white;
+
+
+  background: linear-gradient(90deg, rgba(35,19,13,.97), rgba(66,40,27,.88), rgba(92,59,38,.65));
+
+}
+
+
+.hero-content {
+
+  max-width: 570px;
+
+  position: relative;
+
+  z-index: 1;
+
+}
+
+
+.eyebrow {
+
+  color: var(--gold);
+
+  letter-spacing: 3px;
+
+  font-size: 10px;
+
+  font-weight: 700;
+
+}
+
+
+h1,
+
+h2 {
+
+  font-family: "Playfair Display", serif;
+
+  font-weight: 500;
+
+}
+
+
+.hero h1 {
+
+  font-size: clamp(44px, 6vw, 76px);
+
+  line-height: 1.08;
+
+  margin: 18px 0;
+
+}
+
+
+.hero h1 em,
+
+h2 em {
+
+  color: var(--gold-light);
+
+  font-style: italic;
+
+}
+
+
+.hero-text {
+
+  color: #ded8cf;
+
+  margin-bottom: 32px;
+
+}
+
+
+.button {
+
+  display: inline-flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  min-height: 48px;
+
+  padding: 0 24px;
+
+  font-size: 12px;
+
+  font-weight: 700;
+
+  letter-spacing: .5px;
+
+  transition: .2s;
+
+}
+
+
+.button:hover {
+
+  transform: translateY(-2px);
+
+}
+
+
+.button-gold {
+
+  background: var(--gold);
+
+  color: #17120b;
+
+}
+
+
+.hero {
+
+  min-height: 620px;
+
+  position: relative;
+
+  display: flex;
+
+  align-items: center;
+
+  padding: 80px 10%;
+
+  color: #fff;
+
+
+  background:
+
+    linear-gradient(
+
+      90deg,
+
+      rgba(35, 19, 13, 0.97),
+
+      rgba(66, 40, 27, 0.88),
+
+      rgba(92, 59, 38, 0.65)
+
+    );
+
+
+  border-bottom: 2px solid #C9A46A;
+
+}
+
+
+.hero-content {
+
+  max-width: 570px;
+
+  position: relative;
+
+  z-index: 1;
+
+}
+
+
+.hero h1 em {
+
+  color: #E8C995;
+
+}
+
+
+.hero-text {
+
+  color: #F0E2D0;
+
+}
+
+
+.button-gold {
+
+  background: linear-gradient(
+
+    135deg,
+
+    #E8C995,
+
+    #C9A46A
+
+  );
+
+  color: #2B1912;
+
+}
+
+
+.button-gold:hover {
+
+  background: #F0DDB8;
+
+}
+
+
+/* SEÇÕES */
+
+
+.section {
+
+  padding: 100px 9%;
+
+}
+
+
+/* SOBRE */
+
+
+.intro {
+
+  display: grid;
+
+  grid-template-columns: minmax(260px, .9fr) 1fr;
+
+  gap: 9%;
+
+  align-items: center;
+
+  background: var(--cream);
+
+}
+
+
+.intro-photo {
+
+  height: 480px;
+
+  overflow: hidden;
+
+}
+
+
+.intro-photo img {
+
+  width: 100%;
+
+  height: 100%;
+
+  object-fit: cover;
+
+  object-position: center 25%;
+
+}
+
+
+.intro-copy h2 {
+
+  font-size: clamp(36px, 4vw, 52px);
+
+  margin: 12px 0 18px;
+
+  line-height: 1.1;
+
+}
+
+
+.intro-copy h2 em {
+
+  color: var(--gold);
+
+}
+
+
+.intro-copy p:not(.eyebrow) {
+
+  max-width: 470px;
+
+  color: var(--muted);
+
+  line-height: 1.9;
+
+  font-size: 14px;
+
+}
+
+
+.text-link {
+
+  display: inline-block;
+
+  margin-top: 20px;
+
+  color: #8b693b;
+
+  font-weight: 700;
+
+  font-size: 12px;
+
+}
+
+
+/* SERVIÇOS */
+
+
+.section-heading {
+
+  text-align: center;
+
+  margin-bottom: 38px;
+
+}
+
+
+.section-heading h2 {
+
+  font-size: clamp(36px, 4vw, 52px);
+
+  margin: 12px 0;
+
+}
+
+
+.section-heading > p:last-child {
+
+  color: var(--muted);
+
+  font-size: 13px;
+
+}
+
+
+.service-tabs {
+
+  display: flex;
+
+  justify-content: center;
+
+  gap: 10px;
+
+  margin-bottom: 32px;
+
+}
+
+
+.tab {
+
+  border: 1px solid #d8c8ae;
+
+  color: #75634b;
+
+  background: transparent;
+
+  padding: 12px 32px;
+
+  cursor: pointer;
+
+  font: inherit;
+
+  font-size: 13px;
+
+}
+
+
+.tab.active {
+
+  background: var(--black);
+
+  color: var(--gold-light);
+
+  border-color: var(--black);
+
+}
+
+
+.service-panel {
+
+  display: none;
+
+  max-width: 1000px;
+
+  margin: auto;
+
+}
+
+
+.service-panel.active {
+
+  display: block;
+
+}
+
+
+.price-grid {
+
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 12px;
+
+}
+
+
+.price-card,
+
+.price-group {
+
+  border: 1px solid #e9e2d8;
+
+  padding: 20px 22px;
+
+  background: #fff;
+
+}
+
+
+.price-card {
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  gap: 14px;
+
+}
+
+
+.price-card h3,
+
+.price-group h3 {
+
+  font: 500 17px "Playfair Display", serif;
+
+  margin: 0;
+
+}
+
+
+.price-card strong,
+
+.price-group strong {
+
+  color: #987344;
+
+  font-size: 14px;
+
+  white-space: nowrap;
+
+}
+
+
+.price-list {
+
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 14px;
+
+}
+
+
+.price-group h3 {
+
+  padding-bottom: 13px;
+
+  border-bottom: 1px solid #e9e2d8;
+
+  margin-bottom: 10px;
+
+}
+
+
+.price-group p {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: baseline;
+
+  gap: 12px;
+
+  margin: 10px 0;
+
+  font-size: 12px;
+
+  color: var(--muted);
+
+}
+
+
+.price-group p strong {
+
+  font-size: 12px;
+
+  text-align: right;
+
+}
+
+
+.price-note {
+
+  text-align: center;
+
+  margin: 28px auto 0;
+
+  color: var(--muted);
+
+  font-size: 11px;
+
+}
+
+
+/* GALERIA */
+
+
+.gallery {
+
+  background: var(--cream);
+
+}
+
+
+.gallery-grid {
+
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 20px;
+
+  max-width: 1000px;
+
+  margin: auto;
+
+}
+
+
+.gallery-grid img {
+
+  width: 100%;
+
+  height: 390px;
+
+  object-fit: cover;
+
+}
+
+
+/* AGENDAMENTO */
+
+
+.booking {
+
+  text-align: center;
+
+  padding: 85px 20px;
+
+  background: var(--black-soft);
+
+  color: white;
+
+}
+
+
+.booking h2 {
+
+  font-size: clamp(36px, 4vw, 52px);
+
+  margin: 15px 0;
+
+}
+
+
+.booking > p:not(.eyebrow) {
+
+  color: #c8c0b5;
+
+  font-size: 13px;
+
+  margin-bottom: 26px;
+
+}
+
+
+.button-dark {
+
+  background: var(--gold);
+
+  color: var(--black);
+
+}
+
+
+/* CONTATO */
+
+
+.contact-grid {
+
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 25px;
+
+  max-width: 1000px;
+
+  margin: auto;
+
+  text-align: center;
+
+}
+
+
+.contact-item {
+
+  padding: 28px 16px;
+
+  border: 1px solid #eee7dd;
+
+}
+
+
+.contact-icon {
+
+  color: var(--gold);
+
+  font-size: 28px;
+
+}
+
+
+.contact-item h3 {
+
+  font: 500 21px "Playfair Display", serif;
+
+  margin: 12px 0 8px;
+
+}
+
+
+.contact-item p {
+
+  color: var(--muted);
+
+  font-size: 12px;
+
+  line-height: 1.8;
+
+}
+
+
+/* HORÁRIO DE FUNCIONAMENTO */
+
+
+.opening-hours {
+
+  max-width: 650px;
+
+  margin: 60px auto 0;
+
+  padding: 35px;
+
+  background: var(--cream);
+
+  border: 1px solid #e9e2d8;
+
+}
+
+
+.opening-hours h2 {
+
+  font-size: 30px;
+
+  text-align: center;
+
+  margin: 15px 0 25px;
+
+}
+
+
+.opening-hours > .eyebrow {
+
+  text-align: center;
+
+}
+
+
+.hours-row {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  gap: 15px;
+
+  padding: 18px 0;
+
+  border-bottom: 1px solid #e2d8ca;
+
+  font-size: 13px;
+
+}
+
+
+.hours-row:last-child {
+
+  border-bottom: none;
+
+}
+
+
+.hours-row strong {
+
+  color: #987344;
+
+  white-space: nowrap;
+
+}
+
+
+/* RODAPÉ */
+
+
+.footer {
+
+  padding: 36px 20px;
+
+  text-align: center;
+
+  background: var(--black);
+
+  color: #aaa198;
+
+}
+
+
+.footer-brand {
+
+  display: inline-flex;
+
+  margin-bottom: 15px;
+
+}
+
+
+.footer-brand .brand-mark {
+
+  font-size: 35px;
+
+}
+
+
+.footer-brand .brand-sub {
+
+  font-size: 8px;
+
+}
+
+
+.footer p {
+
+  font-size: 11px;
+
+}
+
+
+.footer small {
+
+  font-size: 10px;
+
+  color: #77716a;
+
+}
+
+
+/* WHATSAPP */
+
+
+.whatsapp-float {
+
+  position: fixed;
+
+  right: 22px;
+
+  bottom: 22px;
+
+  z-index: 30;
+
+  width: 54px;
+
+  height: 54px;
+
+  display: grid;
+
+  place-items: center;
+
+  border-radius: 50%;
+
+  background: #25d366;
+
+  color: white;
+
+  font-size: 27px;
+
+  box-shadow: 0 5px 18px #0003;
+
+}
+
+
+/* CELULARES E TABLETS */
+
+
+@media (max-width: 760px) {
+
+
+  .topbar {
+
+    height: 72px;
+
+    padding: 0 6%;
+
+  }
+
+
+  .brand-mark {
+
+    font-size: 37px;
+
+  }
+
+
+  .menu-toggle {
+
+    display: block;
+
+  }
+
+
+  .nav {
+
+    display: none;
+
+    position: absolute;
+
+    top: 72px;
+
+    left: 0;
+
+    right: 0;
+
+    padding: 22px 7%;
+
+    background: #2b1912;
+
+    flex-direction: column;
+
+    align-items: stretch;
+
+    gap: 20px;
+
+  }
+
+
+  .nav.open {
+
+    display: flex;
+
+  }
+
+
+  .nav .nav-cta {
+
+    text-align: center;
+
+  }
+
+
+  .hero {
+
+    min-height: 600px;
+
+    padding: 70px 8%;
+
+    background-position: 58% center;
+
+  }
+
+
+  .hero h1 {
+
+    font-size: 48px;
+
+  }
+
+
+  .hero-logo {
+
+    width: 86px;
+
+    height: 86px;
+
+    right: 7%;
+
+    bottom: 20px;
+
+  }
+
+
+  .section {
+
+    padding: 70px 7%;
+
+  }
+
+
+  .intro {
+
+    grid-template-columns: 1fr;
+
+    gap: 32px;
+
+  }
+
+
+  .intro-photo {
+
+    height: 390px;
+
+  }
+
+
+  .price-grid,
+
+  .price-list,
+
+  .contact-grid {
+
+    grid-template-columns: 1fr;
+
+  }
+
+
+  .price-card {
+
+    padding: 17px;
+
+  }
+
+
+  .gallery-grid {
+
+    grid-template-columns: 1fr;
+
+  }
+
+
+  .gallery-grid img {
+
+    height: 350px;
+
+  }
+
+
+  .contact-grid {
+
+    gap: 12px;
+
+  }
+
+
+  .opening-hours {
+
+    padding: 25px 18px;
+
+  }
+
+
+  .opening-hours h2 {
+
+    font-size: 25px;
+
+  }
+
+
+  .hours-row {
+
+    font-size: 12px;
+
+  }
+
+
+}
+
+
+/* ACESSIBILIDADE */
+
+
+@media (prefers-reduced-motion: reduce) {
+
+
+  html {
+
+    scroll-behavior: auto;
+
+  }
+
+
+  \,
+
+  \::before,
+
+  \::after {
+
+    transition-duration: .01ms !important;
+
+  }
+
+
+}
+
+
+/* FORMULÁRIO DE AGENDAMENTO */
+
+
+.booking-form {
+
+  max-width: 520px;
+
+  margin: 35px auto 0;
+
+  padding: 30px;
+
+  background: #211d18;
+
+  border: 1px solid #6e5838;
+
+  text-align: left;
+
+}
+
+
+.form-group {
+
+  margin-bottom: 20px;
+
+}
+
+
+.form-group label {
+
+  display: block;
+
+  color: var(--gold-light);
+
+  font-size: 12px;
+
+  margin-bottom: 9px;
+
+}
+
+
+.form-group input,
+
+.form-group select,
+
+.form-group textarea {
+
+  width: 100%;
+
+  padding: 14px;
+
+  border: 1px solid #51483c;
+
+  background: #15120f;
+
+  color: white;
+
+  font-family: "DM Sans", sans-serif;
+
+  font-size: 13px;
+
+  outline: none;
+
+  border-radius: 2px;
+
+}
+
+
+.form-group input:focus,
+
+.form-group select:focus,
+
+.form-group textarea:focus {
+
+  border-color: var(--gold);
+
+}
+
+
+.form-group select:disabled {
+
+  opacity: .5;
+
+  cursor: not-allowed;
+
+}
+
+
+.form-group textarea {
+
+  resize: vertical;
+
+}
+
+
+.form-group input::placeholder,
+
+.form-group textarea::placeholder {
+
+  color: #938a7e;
+
+}
+
+
+.booking-submit {
+
+  width: 100%;
+
+  border: none;
+
+  cursor: pointer;
+
+  font-family: inherit;
+
+}
+
+
+.booking-disclaimer {
+
+  color: #c8c0b5;
+
+  font-size: 11px;
+
+  text-align: center;
+
+  line-height: 1.6;
+
+  margin: 18px 0 0;
+
+}
+
+
+@media (max-width: 760px) {
+
+  .booking-form {
+
+    padding: 22px 17px;
+
+  }
+
+}
+
+/* IDENTIDADE VISUAL M&K BEAUTY — MARROM E DOURADO */
+
+.topbar,
+.footer {
+  background: #2b1912;
+  color: #f5e8d2;
+}
+
+.nav {
+  color: #f0e2d0;
+}
+
+.nav a:hover,
+.text-link:hover {
+  color: #e8c995;
+}
+
+.nav .nav-cta {
+  border-color: #c9a46a;
+  color: #ead6b4;
+}
+
+.hero {
+  background: linear-gradient(
+    90deg,
+    rgba(35, 19, 13, .97),
+    rgba(66, 40, 27, .88),
+    rgba(92, 59, 38, .65)
+  );
+  border-bottom: 2px solid #c9a46a;
+}
+
+.hero h1 em,
+h2 em {
+  color: #ead6b4;
+}
+
+.intro,
+.gallery {
+  background: #f3e9dc;
+}
+
+.services,
+.contact {
+  background: #fbf7f1;
+}
+
+.price-card,
+.price-group,
+.contact-item {
+  background: #fffaf3;
+  border-color: #e4d2b9;
+}
+
+.price-card strong,
+.price-group strong,
+.hours-row strong {
+  color: #946b3e;
+}
+
+.tab {
+  border-color: #c9a46a;
+  color: #765333;
+}
+
+.tab.active {
+  background: #2b1912;
+  color: #ead6b4;
+  border-color: #2b1912;
+}
+
+.booking {
+  background: #3b261b;
+  color: #fffaf3;
+}
+
+.booking-form {
+  background: #2b1912;
+  border-color: #9b774b;
+  border-radius: 8px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  background: #f8f0e6;
+  color: #38251b;
+  border-color: #c9a46a;
+  border-radius: 4px;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: #8b7968;
+}
+
+.form-group label {
+  color: #ead6b4;
+}
+
+.opening-hours {
+  background: #f3e9dc;
+  border-color: #e0c9a8;
+}
+
+.footer {
+  border-top: 2px solid #c9a46a;
+}
+
+.whatsapp-float {
+  background: #25d366;
+  color: #fff;
+}
+
+@media (max-width: 760px) {
+  .nav {
+    background: #2b1912;
+  }
+
+  .booking-form {
+    padding: 22px 17px;
+  }
+}
+
+
+/* CORREÇÃO DA LOGO DO BANNER */
+
+.hero-logo {
+  position: absolute;
+  right: 8%;
+  bottom: 35px;
+
+  width: 125px;
+  height: 125px;
+
+  max-width: 125px;
+  max-height: 125px;
+
+  border-radius: 50%;
+  overflow: hidden;
+
+  border: 2px solid #C9A46A;
+  z-index: 2;
+}
+
+.hero-logo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* AJUSTE PARA CELULARES */
+
+@media (max-width: 760px) {
+  .hero-logo {
+    width: 86px;
+    height: 86px;
+    right: 7%;
+    bottom: 20px;
+  }
+}
+
+
+/* AJUSTE DE ALTURA DO AGENDAMENTO */
+
+.booking {
+  padding: 35px 20px 45px;
+  min-height: auto;
+  height: auto;
+  overflow: visible;
+}
+
+.booking h2 {
+  font-size: clamp(32px, 4vw, 44px);
+  margin: 8px 0 10px;
+}
+
+.booking > p:not(.eyebrow) {
+  margin-bottom: 15px;
+}
+
+.booking-form {
+  width: 100%;
+  max-width: 520px;
+  margin: 15px auto 0;
+  padding: 20px;
+  height: auto;
+  overflow: visible;
+}
+
+.booking-form .form-group {
+  margin-bottom: 10px;
+}
+
+.booking-form .form-group input,
+.booking-form .form-group select {
+  min-height: 40px;
+  padding: 10px 12px;
+}
+
+.booking-form .form-group textarea {
+  min-height: 65px;
+  padding: 10px 12px;
+}
+
+.booking-submit {
+  min-height: 44px;
+  margin-top: 5px;
+}
+
+.booking-disclaimer {
+  margin-top: 10px;
+  font-size: 10px;
+  line-height: 1.4;
+}
+
+/* CELULARES */
+
+@media (max-width: 760px) {
+  .booking {
+    padding: 35px 15px 45px;
+  }
+
+  .booking-form {
+    padding: 17px 14px;
+  }
+}
+
+
+/* AUMENTAR LEVEMENTE O PAINEL DE AGENDAMENTO */
+
+.booking-form {
+  width: 100%;
+  max-width: 580px;
+  padding: 28px 30px;
+  margin-left: auto;
+  margin-right: auto;
+  box-sizing: border-box;
+}
+
+/* CAMPOS MAIS CONFORTÁVEIS */
+
+.booking-form .form-group input,
+.booking-form .form-group select {
+  padding: 12px 14px;
+}
+
+.booking-form .form-group textarea {
+  min-height: 75px;
+  padding: 12px 14px;
+}
+
+/* CELULARES */
+
+@media (max-width: 760px) {
+  .booking-form {
+    max-width: 100%;
+    padding: 20px 16px;
+  }
+}
+
+/* AUMENTAR ALTURA DO PAINEL */
+
+.booking-form {
+  padding-top: 38px;
+  padding-bottom: 38px;
+}
+
+.booking-form .form-group {
+  margin-bottom: 13px;
+}
+
+.booking-form .form-group textarea {
+  min-height: 85px;
+}
+
+.booking-disclaimer {
+  margin-top: 14px;
+}
+
+
+
+/* SELEÇÃO DE MÚLTIPLOS SERVIÇOS - M&K BEAUTY */
+
+.services-selection {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  padding: 0;
+  background: transparent;
+  border: none;
+}
+
+/* CARTÕES DAS CATEGORIAS */
+
+.service-category {
+  background: #352219;
+  border: 1px solid #806044;
+  border-radius: 10px;
+  padding: 20px 16px;
+  min-width: 0;
+}
+
+.service-category h4 {
+  color: #E8C995;
+  font-family: "Playfair Display", serif;
+  font-size: 21px;
+  font-weight: 500;
+  margin: 0 0 16px;
+  padding-bottom: 13px;
+  border-bottom: 1px solid #806044;
+}
+
+/* OPÇÕES INDIVIDUAIS */
+
+.services-selection .service-option {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 11px;
+  margin: 0 0 8px;
+  box-sizing: border-box;
+
+  background: #422d21;
+  border: 1px solid #624832;
+  border-radius: 6px;
+
+  color: #F5E8D2;
+  font-family: "DM Sans", sans-serif;
+  font-size: 12px;
+  line-height: 1.4;
+
+  cursor: pointer;
+  transition: background .2s, border-color .2s;
+}
+
+/* CHECKBOX */
+
+.services-selection .service-option input[type="checkbox"] {
+  appearance: auto;
+  accent-color: #C9A46A;
+  width: 17px;
+  height: 17px;
+  flex: 0 0 17px;
+  margin: 0;
+  cursor: pointer;
+}
+
+/* TEXTO DO SERVIÇO */
+
+.services-selection .service-option span {
+  display: block;
+  flex: 1;
+}
+
+/* SERVIÇO SELECIONADO */
+
+.services-selection .service-option:has(input:checked) {
+  background: #72502F;
+  border-color: #E2C18B;
+  color: #FFFFFF;
+}
+
+/* EFEITO AO PASSAR O MOUSE */
+
+.services-selection .service-option:hover {
+  border-color: #D5B47D;
+  background: #59402D;
+}
+
+/* INSTRUÇÃO */
+
+.selection-hint {
+  display: block;
+  color: #E8C995;
+  font-size: 12px;
+  margin-top: 13px;
+  text-align: left;
+}
+
+/* CELULARES */
+
+@media (max-width: 650px) {
+  .services-selection {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .service-category {
+    padding: 17px 13px;
+  }
+
+  .service-category h4 {
+    font-size: 19px;
+  }
+
+  .services-selection .service-option {
+    min-height: 46px;
+    font-size: 13px;
+  }
+}
+
+/* OPÇÕES DE COMPRIMENTO E NÍVEL */
+
+.service-choice {
+  margin-bottom: 12px;
+}
+
+.service-variant {
+  display: block;
+  width: calc(100% - 28px);
+  margin: 8px 14px 5px;
+  padding: 10px;
+  background: #211710;
+  color: #F5E8D2;
+  border: 1px solid #C9A46A;
+  border-radius: 5px;
+  font: inherit;
+  font-size: 12px;
+}
+
+.service-variant:disabled {
+  display: none;
+}
+
+/* RESUMO DO ORÇAMENTO */
+
+.booking-summary {
+  margin-top: 22px;
+  padding: 20px;
+  background: #352219;
+  border: 1px solid #C9A46A;
+  border-radius: 8px;
+  color: #F5E8D2;
+}
+
+.booking-summary h3 {
+  color: #E8C995;
+  font-family: "Playfair Display", serif;
+  font-size: 20px;
+  margin: 0 0 12px;
+}
+
+.booking-summary ul {
+  padding-left: 20px;
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+.booking-total {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  border-top: 1px solid #806044;
+  padding-top: 15px;
+  margin-top: 15px;
+}
+
+.booking-total strong {
+  color: #E8C995;
+  font-size: 23px;
+}
+
+.booking-summary p {
+  font-size: 10px;
+  color: #D8C5AA;
+  margin-bottom: 0;
+}

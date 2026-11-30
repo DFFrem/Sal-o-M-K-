@@ -1,0 +1,651 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="M&K Beauty - Salão de beleza em Jundiaí. Serviços de unhas e cabelos. Agende seu horário!">
+
+  <title>M&K Beauty | Salão de Beleza</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="estilos-adicionais-mk.css">
+</head>
+
+<body>
+
+  <!-- CABEÇALHO -->
+  <header class="topbar">
+
+    <a class="brand" href="#inicio">
+      <span class="brand-mark">M<span>&</span>K</span>
+      <span class="brand-sub">BEAUTY</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-label="Abrir menu">
+      ☰
+    </button>
+
+    <nav class="nav" id="nav">
+      <a href="#inicio">Início</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#contato">Contato</a>
+      <a href="#horarios">Horários de funcionamento</a>
+      <a href="#agendamento" class="nav-cta">Agendar horário</a>
+    </nav>
+
+  </header>
+
+  <main>
+
+    <!-- INÍCIO -->
+    <section class="hero" id="inicio">
+
+      <div class="hero-content">
+        <p class="eyebrow">SEU MOMENTO DE CUIDADO</p>
+
+        <h1>
+          Realce sua beleza.
+          <br>
+          <em>Valorize você.</em>
+        </h1>
+
+        <p class="hero-text">
+          Cuidado, beleza e autoestima em cada detalhe.
+        </p>
+
+        <a
+          class="button button-gold"
+          href="https://wa.me/5511958679311?text=Olá! Gostaria de agendar um horário, por favor."
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Agendar pelo WhatsApp
+        </a>
+      </div>
+
+      <div class="hero-logo">
+        <img src="assets/logo-mk.jpeg" alt="Logo M&K Beauty">
+      </div>
+
+    </section>
+
+    <!-- SOBRE -->
+    <section class="intro section" id="sobre">
+
+      <div class="intro-photo">
+        <img src="assets/proprietaria.jpeg" alt="Proprietária da M&K Beauty">
+      </div>
+
+      <div class="intro-copy">
+        <p class="eyebrow">M&K BEAUTY</p>
+
+        <h2>
+          Beleza em cada
+          <br>
+          <em>detalhe.</em>
+        </h2>
+
+        <p>
+          Um espaço pensado para você cuidar de si,
+          renovar a autoestima e viver uma experiência
+          especial. Conheça nossos serviços de unhas e cabelos.
+        </p>
+
+        <a class="text-link" href="#servicos">
+          Conheça nossos serviços →
+        </a>
+      </div>
+
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section class="services section" id="servicos">
+
+      <div class="section-heading">
+        <p class="eyebrow">CUIDADO DO SEU JEITO</p>
+        <h2>Nossos serviços</h2>
+        <p>Escolha seu cuidado e consulte os valores.</p>
+      </div>
+
+      <!-- ABAS -->
+      <div class="service-tabs">
+        <button class="tab active" data-target="unhas" type="button">
+          Unhas
+        </button>
+
+        <button class="tab" data-target="cabelos" type="button">
+          Cabelos
+        </button>
+      </div>
+
+      <!-- SERVIÇOS DE UNHAS -->
+      <div class="service-panel active" id="unhas">
+
+        <div class="price-grid">
+
+          <article class="price-card">
+            <h3>Unhas da mão</h3>
+            <strong>R$ 40,00</strong>
+          </article>
+
+          <article class="price-card">
+            <h3>Unhas do pé</h3>
+            <strong>R$ 50,00</strong>
+          </article>
+
+          <article class="price-card">
+            <h3>Unhas de gel mão</h3>
+            <strong>R$ 90,00</strong>
+          </article>
+
+          <article class="price-card">
+            <h3>Unhas de gel pé</h3>
+            <strong>R$ 80,00</strong>
+          </article>
+
+          <article class="price-card">
+            <h3>Pé na bacia</h3>
+            <strong>R$ 70,00</strong>
+          </article>
+
+          <article class="price-card">
+            <h3>Spa dos pés</h3>
+            <strong>R$ 90,00</strong>
+          </article>
+
+          <article class="price-card">
+            <h3>Molde FS</h3>
+            <strong>R$ 160,00</strong>
+          </article>
+
+          <article class="price-card">
+            <h3>Blindagem</h3>
+            <strong>R$ 100,00</strong>
+          </article>
+
+          <article class="price-card">
+            <h3>Esmaltação</h3>
+            <strong>R$ 20,00</strong>
+          </article>
+
+          <article class="price-card">
+            <h3>Banho de gel</h3>
+            <strong>R$ 110,00</strong>
+          </article>
+
+        </div>
+      </div>
+
+      <!-- SERVIÇOS DE CABELO -->
+      <div class="service-panel" id="cabelos" hidden>
+
+        <div class="price-list">
+
+          <div class="price-group">
+            <h3>Escova</h3>
+            <p><span>Cabelo curto</span><strong>R$ 70,00</strong></p>
+            <p><span>Cabelo médio</span><strong>R$ 80,00</strong></p>
+            <p><span>Cabelo longo</span><strong>R$ 90,00</strong></p>
+          </div>
+
+          <div class="price-group">
+            <h3>Escova com babyliss ou chapinha</h3>
+            <p><span>Cabelo curto</span><strong>R$ 110,00</strong></p>
+            <p><span>Cabelo médio</span><strong>R$ 130,00</strong></p>
+            <p><span>Cabelo longo</span><strong>R$ 150,00</strong></p>
+          </div>
+
+          <div class="price-group">
+            <h3>Hidratação / Nutrição</h3>
+            <p><span>Cabelo curto</span><strong>R$ 140,00</strong></p>
+            <p><span>Cabelo médio</span><strong>R$ 160,00</strong></p>
+            <p><span>Cabelo longo</span><strong>R$ 180,00</strong></p>
+          </div>
+
+          <div class="price-group">
+            <h3>Reconstrução</h3>
+            <p><span>Cabelo curto</span><strong>R$ 160,00</strong></p>
+            <p><span>Cabelo médio</span><strong>R$ 180,00</strong></p>
+            <p><span>Cabelo longo</span><strong>R$ 200,00</strong></p>
+          </div>
+
+          <div class="price-group">
+            <h3>Corte</h3>
+            <p><span>Valor</span><strong>R$ 85,00</strong></p>
+          </div>
+
+          <div class="price-group">
+            <h3>Retoque de raiz</h3>
+            <p><span>Valor</span><strong>R$ 160,00</strong></p>
+          </div>
+
+          <div class="price-group">
+            <h3>Coloração completa</h3>
+            <p><span>Valor</span><strong>R$ 180 a R$ 280</strong></p>
+          </div>
+
+          <div class="price-group">
+            <h3>Mechas</h3>
+            <p><span>Topo</span><strong>R$ 280 a R$ 380</strong></p>
+            <p><span>Nível 1</span><strong>R$ 380 a R$ 480</strong></p>
+            <p><span>Nível 2</span><strong>R$ 550 a R$ 650</strong></p>
+            <p><span>Nível 3</span><strong>R$ 750 a R$ 850</strong></p>
+          </div>
+
+          <div class="price-group">
+            <h3>Progressiva</h3>
+            <p><span>Franja</span><strong>R$ 150,00</strong></p>
+            <p><span>Nível 1</span><strong>R$ 220 a R$ 270</strong></p>
+            <p><span>Nível 2</span><strong>R$ 300 a R$ 380</strong></p>
+            <p><span>Nível 3</span><strong>R$ 400 a R$ 480</strong></p>
+          </div>
+
+          <div class="price-group">
+            <h3>Selagem</h3>
+            <p><span>Nível 1</span><strong>R$ 180 a R$ 220</strong></p>
+            <p><span>Nível 2</span><strong>R$ 240 a R$ 290</strong></p>
+            <p><span>Nível 3</span><strong>R$ 300 a R$ 380</strong></p>
+          </div>
+
+        </div>
+      </div>
+
+      <p class="price-note">
+        * Valores sujeitos à confirmação. Consulte disponibilidade pelo WhatsApp.
+      </p>
+
+    </section>
+
+    <!-- GALERIA -->
+    <section class="gallery section" id="galeria">
+
+      <div class="section-heading">
+        <p class="eyebrow">UM POUCO DO NOSSO TRABALHO</p>
+        <h2>Galeria</h2>
+      </div>
+
+      <div class="gallery-grid">
+        <img
+          src="assets/unhas-classicas.jpeg"
+          alt="Trabalho de unhas em tons claros"
+        >
+
+        <img
+          src="assets/unhas-decoradas.jpeg"
+          alt="Unhas decoradas"
+        >
+      </div>
+
+    </section>
+
+    <!-- AGENDAMENTO -->
+    <section class="booking" id="agendamento">
+
+      <p class="eyebrow">SEU MOMENTO COMEÇA AQUI</p>
+      <h2>Agende seu horário</h2>
+      <p>Escolha seu serviço e solicite seu horário pelo WhatsApp.</p>
+
+      <form id="bookingForm" class="booking-form">
+
+        <div class="form-group">
+          <label for="clientName">Seu nome</label>
+          <input
+            type="text"
+            id="clientName"
+            placeholder="Digite seu nome"
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label>Escolha seus serviços</label>
+
+          <div class="services-selection">
+
+            <!-- UNHAS -->
+<div class="service-category">
+
+  <h4>Unhas</h4>
+
+  <label class="service-option">
+    <input type="checkbox" name="services" value="Unhas da mão">
+    <span>Unhas da mão — R$ 40,00</span>
+  </label>
+
+  <label class="service-option">
+    <input type="checkbox" name="services" value="Unhas do pé">
+    <span>Unhas do pé — R$ 50,00</span>
+  </label>
+
+  <label class="service-option">
+    <input type="checkbox" name="services" value="Unhas de gel mão">
+    <span>Unhas de gel mão — R$ 90,00</span>
+  </label>
+
+  <label class="service-option">
+    <input type="checkbox" name="services" value="Unhas de gel pé">
+    <span>Unhas de gel pé — R$ 80,00</span>
+  </label>
+
+  <label class="service-option">
+    <input type="checkbox" name="services" value="Pé na bacia">
+    <span>Pé na bacia — R$ 70,00</span>
+  </label>
+
+  <label class="service-option">
+    <input type="checkbox" name="services" value="Spa dos pés">
+    <span>Spa dos pés — R$ 90,00</span>
+  </label>
+
+  <label class="service-option">
+    <input type="checkbox" name="services" value="Molde FS">
+    <span>Molde FS — R$ 160,00</span>
+  </label>
+
+  <label class="service-option">
+    <input type="checkbox" name="services" value="Blindagem">
+    <span>Blindagem — R$ 100,00</span>
+  </label>
+
+  <label class="service-option">
+    <input type="checkbox" name="services" value="Esmaltação">
+    <span>Esmaltação — R$ 20,00</span>
+  </label>
+
+  <label class="service-option">
+    <input type="checkbox" name="services" value="Banho de gel">
+    <span>Banho de gel — R$ 110,00</span>
+  </label>
+
+</div>
+
+            <!-- CABELOS -->
+            <div class="service-category">
+              <h4>Cabelos</h4>
+
+              <div class="service-choice">
+                <label class="service-option">
+                  <input type="checkbox" name="services" value="Escova" data-variant-select="escovaVariant">
+                  <span>Escova</span>
+                </label>
+                <select id="escovaVariant" class="service-variant" disabled>
+                  <option value="">Escolha o comprimento</option>
+                  <option value="Curto" data-price="70">Curto — R$ 70,00</option>
+                  <option value="Médio" data-price="80">Médio — R$ 80,00</option>
+                  <option value="Longo" data-price="90">Longo — R$ 90,00</option>
+                </select>
+              </div>
+
+              <div class="service-choice">
+                <label class="service-option">
+                  <input type="checkbox" name="services" value="Escova com babyliss ou chapinha" data-variant-select="babylissVariant">
+                  <span>Escova com babyliss ou chapinha</span>
+                </label>
+                <select id="babylissVariant" class="service-variant" disabled>
+                  <option value="">Escolha o comprimento</option>
+                  <option value="Curto" data-price="110">Curto — R$ 110,00</option>
+                  <option value="Médio" data-price="130">Médio — R$ 130,00</option>
+                  <option value="Longo" data-price="150">Longo — R$ 150,00</option>
+                </select>
+              </div>
+
+              <div class="service-choice">
+                <label class="service-option">
+                  <input type="checkbox" name="services" value="Hidratação / Nutrição" data-variant-select="hidratacaoVariant">
+                  <span>Hidratação / Nutrição</span>
+                </label>
+                <select id="hidratacaoVariant" class="service-variant" disabled>
+                  <option value="">Escolha o comprimento</option>
+                  <option value="Curto" data-price="140">Curto — R$ 140,00</option>
+                  <option value="Médio" data-price="160">Médio — R$ 160,00</option>
+                  <option value="Longo" data-price="180">Longo — R$ 180,00</option>
+                </select>
+              </div>
+
+              <div class="service-choice">
+                <label class="service-option">
+                  <input type="checkbox" name="services" value="Reconstrução" data-variant-select="reconstrucaoVariant">
+                  <span>Reconstrução</span>
+                </label>
+                <select id="reconstrucaoVariant" class="service-variant" disabled>
+                  <option value="">Escolha o comprimento</option>
+                  <option value="Curto" data-price="160">Curto — R$ 160,00</option>
+                  <option value="Médio" data-price="180">Médio — R$ 180,00</option>
+                  <option value="Longo" data-price="200">Longo — R$ 200,00</option>
+                </select>
+              </div>
+
+              <label class="service-option">
+                <input type="checkbox" name="services" value="Corte">
+                <span>Corte — R$ 85,00</span>
+              </label>
+
+              <label class="service-option">
+                <input type="checkbox" name="services" value="Retoque de raiz">
+                <span>Retoque de raiz — R$ 160,00</span>
+              </label>
+
+              <label class="service-option">
+                <input type="checkbox" name="services" value="Coloração completa" data-price-min="180" data-price-max="280">
+                <span>Coloração completa — R$ 180,00 a R$ 280,00</span>
+              </label>
+
+              <div class="service-choice">
+                <label class="service-option">
+                  <input type="checkbox" name="services" value="Mechas" data-variant-select="mechasVariant">
+                  <span>Mechas</span>
+                </label>
+                <select id="mechasVariant" class="service-variant" disabled>
+                  <option value="">Escolha o nível</option>
+                  <option value="Topo" data-price="280" data-price-max="380">Topo — R$ 280,00 a R$ 380,00</option>
+                  <option value="Nível 1" data-price="380" data-price-max="480">Nível 1 — R$ 380,00 a R$ 480,00</option>
+                  <option value="Nível 2" data-price="550" data-price-max="650">Nível 2 — R$ 550,00 a R$ 650,00</option>
+                  <option value="Nível 3" data-price="750" data-price-max="850">Nível 3 — R$ 750,00 a R$ 850,00</option>
+                </select>
+              </div>
+
+              <div class="service-choice">
+                <label class="service-option">
+                  <input type="checkbox" name="services" value="Progressiva" data-variant-select="progressivaVariant">
+                  <span>Progressiva</span>
+                </label>
+                <select id="progressivaVariant" class="service-variant" disabled>
+                  <option value="">Escolha o nível</option>
+                  <option value="Franja" data-price="150">Franja — R$ 150,00</option>
+                  <option value="Nível 1" data-price="220" data-price-max="270">Nível 1 — R$ 220,00 a R$ 270,00</option>
+                  <option value="Nível 2" data-price="300" data-price-max="380">Nível 2 — R$ 300,00 a R$ 380,00</option>
+                  <option value="Nível 3" data-price="400" data-price-max="480">Nível 3 — R$ 400,00 a R$ 480,00</option>
+                </select>
+              </div>
+
+              <div class="service-choice">
+                <label class="service-option">
+                  <input type="checkbox" name="services" value="Selagem" data-variant-select="selagemVariant">
+                  <span>Selagem</span>
+                </label>
+                <select id="selagemVariant" class="service-variant" disabled>
+                  <option value="">Escolha o nível</option>
+                  <option value="Nível 1" data-price="180" data-price-max="220">Nível 1 — R$ 180,00 a R$ 220,00</option>
+                  <option value="Nível 2" data-price="240" data-price-max="290">Nível 2 — R$ 240,00 a R$ 290,00</option>
+                  <option value="Nível 3" data-price="300" data-price-max="380">Nível 3 — R$ 300,00 a R$ 380,00</option>
+                </select>
+              </div>
+
+            </div>
+          </div>
+
+          <small class="selection-hint">
+            Você pode selecionar mais de um serviço.
+          </small>
+        </div>
+
+        <!-- RESUMO DO ORÇAMENTO -->
+        <div class="booking-summary">
+          <h3>Resumo do seu pedido</h3>
+
+          <ul id="bookingServiceList">
+            <li>Nenhum serviço selecionado</li>
+          </ul>
+
+          <div class="booking-total">
+            <span>Valor estimado</span>
+            <strong id="bookingTotal">
+              Selecione seus serviços
+            </strong>
+          </div>
+
+          <p>Os valores finais serão confirmados pela equipe.</p>
+        </div>
+
+        <div class="form-group">
+          <label for="bookingDate">Escolha a data</label>
+          <input type="date" id="bookingDate" required>
+        </div>
+
+        <div class="form-group">
+          <label for="bookingTime">Horário desejado</label>
+          <select id="bookingTime" required disabled>
+            <option value="">Escolha primeiro a data</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="bookingNotes">Observações (opcional)</label>
+          <textarea
+            id="bookingNotes"
+            placeholder="Alguma informação adicional?"
+            rows="3"
+          ></textarea>
+        </div>
+
+        <button type="submit" class="button button-gold booking-submit">
+          Solicitar pelo WhatsApp
+        </button>
+
+        <p class="booking-disclaimer">
+          O horário será confirmado pela equipe da M&K Beauty
+          após a verificação da disponibilidade.
+        </p>
+
+      </form>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="contact section" id="contato">
+
+      <div class="section-heading">
+        <p class="eyebrow">VENHA NOS VISITAR</p>
+        <h2>Contato</h2>
+      </div>
+
+      <div class="contact-grid">
+
+        <div class="contact-item">
+          <span class="contact-icon">⌖</span>
+          <h3>Endereço</h3>
+          <p>
+            R. Benvinda Del Nero, 1615
+            <br>
+            Jardim Florestal – Jundiaí/SP
+          </p>
+          <a
+            class="text-link"
+            href="https://www.google.com/maps/search/?api=1&query=R.%20Benvinda%20Del%20Nero%201615%2C%20Jundia%C3%AD%20SP"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Ver no mapa →
+          </a>
+        </div>
+
+        <div class="contact-item">
+          <span class="contact-icon">◎</span>
+          <h3>Instagram</h3>
+          <p>@m.kbeautysalao</p>
+          <a
+            class="text-link"
+            href="https://www.instagram.com/m.kbeautysalao/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Acessar Instagram →
+          </a>
+        </div>
+
+        <div class="contact-item">
+          <span class="contact-icon">✆</span>
+          <h3>WhatsApp</h3>
+          <p>(11) 95867-9311</p>
+          <a
+            class="text-link"
+            href="https://wa.me/5511958679311"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Enviar mensagem →
+          </a>
+        </div>
+
+      </div>
+
+      <!-- HORÁRIO DE FUNCIONAMENTO -->
+      <div class="opening-hours" id="horarios">
+
+        <p class="eyebrow">ESTAMOS ESPERANDO POR VOCÊ</p>
+        <h2>Horário de funcionamento</h2>
+
+        <div class="hours-row">
+          <span>Segunda a sábado</span>
+          <strong>08:00 às 20:00</strong>
+        </div>
+
+        <div class="hours-row">
+          <span>Domingos e feriados</span>
+          <strong>09:00 às 16:00</strong>
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer class="footer">
+
+    <a class="brand footer-brand" href="#inicio">
+      <span class="brand-mark">M<span>&</span>K</span>
+      <span class="brand-sub">BEAUTY</span>
+    </a>
+
+    <p>Salão de Beleza · Jundiaí/SP</p>
+
+    <small>
+      © <span id="year"></span> M&K Beauty.
+      Todos os direitos reservados.
+    </small>
+
+  </footer>
+
+  <!-- BOTÃO FLUTUANTE WHATSAPP -->
+  <a
+    class="whatsapp-float"
+    href="https://wa.me/5511958679311"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Fale pelo WhatsApp"
+  >
+    ✆
+  </a>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
